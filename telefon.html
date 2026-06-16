@@ -1,0 +1,369 @@
+
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telefon Do'koni</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+   <link rel="stylesheet" href="./telefon.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Sayt kodi shu yerda -->
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+<nav>
+    <a href="#" class="logo">
+        <i class="fa-solid fa-mobile-screen"></i>
+        PhoneUz
+    </a>
+
+    <ul>
+        <li><a href="./index.html">Bosh Sahifa</a></li>
+        <li><a href="./telefon.html">Telefonlar</a></li>
+        <li><a href="./Haqida/Haqida .html">Biz Haqimizda</a></li>
+        <li><a href="./manzil.html      ">Manzil</a></li>
+       
+    </ul>
+
+  <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#cartModal">
+    Savatcha (<span id="cartCount">0</span>)
+</a>
+ <script>
+
+
+</script>
+</div>
+</nav>
+<section class="hero">
+    <div class="hero-text">
+        <h1>Eng So‘nggi Smartfonlar</h1>
+        <p>iPhone, Samsung, Xiaomi va boshqa brendlar</p>
+        <a href="#" class="btn">Ko‘rish</a>
+    </div>
+</section>
+<div class="modal fade" id="cartModal" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Savatcha</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <ul id="cartItems" class="list-group"></ul>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Yopish</button>
+        <button class="btn btn-success"><a href="./olish.html">To‘lov qilish</a></button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+<br>
+<div class="row g-4">
+    <!-- 1. iPhone 16 Pro Max -->
+    <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+            <img src="https://avatars.mds.yandex.net/get-mpic/17447586/2a0000019d75bbf0ebb3c88dafd2b3700cb5/orig" class="card-img-top" alt="iPhone 16 Pro Max">
+            <div class="card-body">
+                <h5 class="card-title">iPhone 16 Pro Max</h5>
+                <p class="card-text">256GB | 8GB RAM</p>
+                <h4 class="text-primary">$1199</h4>
+              <button class="btn btn-warning w-100 add-to-cart"
+    data-name="iPhone 16 Pro Max"
+    data-price="$1199">
+    Sotib olish
+</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Samsung Galaxy S25 Ultra -->
+    <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+            <img src="https://avatars.mds.yandex.net/get-mpic/10683269/2a00000194bd1d0d92d2bf6c67382d92402d/orig" class="card-img-top" alt="Samsung Galaxy S25 Ultra">
+            <div class="card-body">
+                <h5>Samsung Galaxy S25 Ultra</h5>
+                <p>512GB | 12GB RAM</p>
+                <h4 class="text-primary">$1099</h4>
+              <button class="btn btn-warning w-100 add-to-cart"
+    data-name="Samsung Galaxy S25 Ultra"
+    data-price="$1099">
+    Sotib olish
+</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Xiaomi 15 Ultra -->
+    <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+            <img src="https://avatars.mds.yandex.net/get-mpic/15041520/2a0000019d962217ae03ec2c9dbbdcf2a113/orig" class="card-img-top" alt="Xiaomi 15 Ultra">
+            <div class="card-body">
+                <h5>Xiaomi 15 Ultra</h5>
+                <p>256GB | 12GB RAM</p>
+                <h4 class="text-primary">$899</h4>
+             <button class="btn btn-warning w-100 add-to-cart"
+    data-name="Xiaomi 15 Ultra"
+    data-price="$1099">
+    Sotib olish
+</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. Honor Magic 7 Pro -->
+    <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+            <img src="https://i.ebayimg.com/images/g/MmsAAeSwdgFo0jLe/s-l1600.jpg" class="card-img-top" alt="Honor Magic 7 Pro">
+            <div class="card-body">
+                <h5>Honor Magic 7 Pro</h5>
+                <p>256GB | 8GB RAM</p>
+                <h4 class="text-primary">$799</h4>
+           <button class="btn btn-warning w-100 add-to-cart"
+    data-name="Honor Magic 7 Pro"
+    data-price="$1099">
+    Sotib olish
+</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. Oppo Find X8 -->
+    <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+            <img src="https://n.cdn.cdek.shopping/images/shopping/08c185404b734fcc964c979c40177585.jpg?v=1" class="card-img-top" alt="Oppo Find X8">
+            <div class="card-body">
+                <h5>Oppo Find X8</h5>
+                <p>256GB | 12GB RAM</p>
+                <h4 class="text-primary">$750</h4>
+              <button class="btn btn-warning w-100 add-to-cart"
+    data-name="Oppo Find X8"
+    data-price="$1099">
+    Sotib olish
+</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. Vivo X200 -->
+    <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+            <img src="https://avatars.mds.yandex.net/get-mpic/5236304/2a0000019318e04e036c74faf9590c57447a/9hq" class="card-img-top" alt="Vivo X200">
+            <div class="card-body">
+                <h5>Vivo X200</h5>
+                <p>256GB | 12GB RAM</p>
+                <h4 class="text-primary">$720</h4>
+        <button class="btn btn-warning w-100 add-to-cart"
+    data-name="Vivo X200"
+    data-price="$1099">
+    Sotib olish
+</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7. Google Pixel 10 -->
+    <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+            <img src="https://image.ceneostatic.pl/data/products/187345506/i-google-pixel-10-5g-12-256gb-jasnoliliowy.jpg" class="card-img-top" alt="Google Pixel 10">
+            <div class="card-body">
+                <h5>Google Pixel 10</h5>
+                <p>128GB | 8GB RAM</p>
+                <h4 class="text-primary">$850</h4>
+              <button class="btn btn-warning w-100 add-to-cart"
+    data-name="Google Pixel 10"
+    data-price="$1099">
+    Sotib olish
+</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 8. Nothing Phone 3 -->
+    <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+            <img src="https://trashbox.ru/ifiles2/2120209_0e141e_gsmarena_008.jpg_min.jpg/2025-07-01-predstavlen-nothing-phone-3-12.webp" class="card-img-top" alt="Nothing Phone 3">
+            <div class="card-body">
+                <h5>Nothing Phone 3</h5>
+                <p>256GB | 12GB RAM</p>
+                <h4 class="text-primary">$699</h4>
+              <button class="btn btn-warning w-100 add-to-cart"
+    data-name="Nothing Phone 3"
+    data-price="$1099">
+    Sotib olish
+</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 9. OnePlus 14 -->
+    <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+            <img src="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc4/OnePlus-14-new-leak-teaser.jpg" class="card-img-top" alt="OnePlus 14">
+            <div class="card-body">
+                <h5>OnePlus 14</h5>
+                <p>512GB | 16GB RAM</p>
+                <h4 class="text-primary">$899</h4>
+                <button class="btn btn-warning w-100 add-to-cart"
+    data-name="OnePlus 14"
+    data-price="$1099">
+    Sotib olish
+</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 10. Realme GT -->
+    <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+            <img src="https://avatars.mds.yandex.net/get-mpic/15389086/2a000001970fff3a815c80133c2a10ac82a8/orig" class="card-img-top" alt="Realme GT">
+            <div class="card-body">
+                <h5>Realme GT</h5>
+                <p>256GB | 12GB RAM</p>
+                <h4 class="text-primary">$620</h4>
+              <button class="btn btn-warning w-100 add-to-cart"
+    data-name="Realme GT"
+    data-price="$1099">
+    Sotib olish
+</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 11. ASUS ROG Phone 9 -->
+    <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+            <img src="https://press.asus.com/assets/w_1024,h_1024/90873636-28d7-4318-aba1-bf9d6fa764bc/ROG%20Phone%209&9%20pro_Group%20Photo_04.png" class="card-img-top" alt="ASUS ROG Phone 9">
+            <div class="card-body">
+                <h5>ASUS ROG Phone 9</h5>
+                <p>512GB | 16GB RAM</p>
+                <h4 class="text-primary">$999</h4>
+              <button class="btn btn-warning w-100 add-to-cart"
+    data-name="ASUS ROG Phone 9"
+    data-price="$1099">
+    Sotib olish
+</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 12. Sony Xperia 1 VII -->
+    <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+            <img src="https://avatars.mds.yandex.net/get-mpic/14873814/2a000001979bde4ab06f7abd1287e4af20c0/orig" class="card-img-top" alt="Sony Xperia 1 VII">
+            <div class="card-body">
+                <h5>Sony Xperia 1 VII</h5>
+                <p>256GB | 12GB RAM</p>
+                <h4 class="text-primary">$1199</h4>
+              <button class="btn btn-warning w-100 add-to-cart"
+    data-name="Sony Xperia 1 VII"
+    data-price="$1099">
+    Sotib olish
+</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 13. Huawei Pura 70 Ultra -->
+    <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+            <img src="https://avatars.mds.yandex.net/get-mpic/6364476/2a000001911dd484077f0aba5c89f33e2712/orig" class="card-img-top" alt="Huawei Pura 70 Ultra">
+            <div class="card-body">
+                <h5>Huawei Pura 70 Ultra</h5>
+                <p>512GB | 16GB RAM</p>
+                <h4 class="text-primary">$1050</h4>
+           <button class="btn btn-warning w-100 add-to-cart"
+    data-name="Huawei Pura 70 Ultra"
+    data-price="$1099">
+    Sotib olish
+</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 14. Motorola Edge 50 Ultra -->
+    <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+            <img src="https://ir.ozone.ru/s3/multimedia-1-n/7150498655.jpg" class="card-img-top" alt="Motorola Edge 50 Ultra">
+            <div class="card-body">
+                <h5>Motorola Edge 50 Ultra</h5>
+                <p>512GB | 12GB RAM</p>
+                <h4 class="text-primary">$850</h4>
+             <button class="btn btn-warning w-100 add-to-cart"
+    data-name="Motorola Edge 50 Ultra"
+    data-price="$1099">
+    Sotib olish
+</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 15. Poco F6 Pro -->
+    <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+            <img src="https://avatars.mds.yandex.net/i?id=4e8a9bd741ee46913a9555eea9c0adc6a2b55af5-4354931-images-thumbs&n=13" class="card-img-top" alt="Poco F6 Pro">
+            <div class="card-body">
+                <h5>Poco F6 Pro</h5>
+                <p>256GB | 12GB RAM</p>
+                <h4 class="text-primary">$499</h4>
+           <button class="btn btn-warning w-100 add-to-cart"
+    data-name="Poco F6 Pro"
+    data-price="$1099">
+    Sotib olish
+</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 16. iPhone SE 4 -->
+    <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+            <img src="https://ichip.ru/images/cache/2025/2/11/q90_1039912_eeca2063aec3ac9c50141fc56.jpeg    " class="card-img-top" alt="iPhone SE 4">
+            <div class="card-body">
+                <h5>iPhone SE 4</h5>
+                <p>128GB | 6GB RAM</p>
+                <h4 class="text-primary">$499</h4>
+         <button class="btn btn-warning w-100 add-to-cart"
+    data-name="iPhone SE 4"
+    data-price="$1099">
+    Sotib olish
+</button>
+            </div>
+        </div>
+    </div>  
+</div>
+    <footer class="footer">
+  <div class="container text-center">
+    <h5>PhoneUz</h5>
+    <p>📍 Toshkent | 📞 +998 90 123 45 67</p>
+
+    <div class="social">
+      <a href="#"><i class="fa-brands fa-telegram"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+    </div>
+
+    <p class="copy">© 2026 PhoneUz</p>
+  </div>
+</footer>
+</body>
+</html>
